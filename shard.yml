@@ -1,0 +1,10 @@
+name: ara3687
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Orienteering Bearing & Waypoint Calculator — works bearings for orienteering courses from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3687, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3687:
+    main: src/main.cr
